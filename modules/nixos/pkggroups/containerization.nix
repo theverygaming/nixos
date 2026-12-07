@@ -23,6 +23,7 @@ in
   config = lib.mkIf cfg.enable {
     environment.systemPackages = with pkgs; [
       docker-compose
+      runc
     ];
     virtualisation.docker =
       if cfg.rootless then
