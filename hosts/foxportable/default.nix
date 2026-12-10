@@ -87,5 +87,16 @@
   sops.defaultSopsFile = flakeInputs.secrets + "/empty.yaml";
   sops.age.sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
 
+  # The laptop has 16GB of RAM. We NEED memory compression to survive in this economy
+  # windows users when their CPU usage skyrockets from memory comprssion-
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryPercent = 80; # in this economy....
+  };
+  boot.kernel.sysctl = {
+    "vm.page-cluster" = 0; # do not read any extra pages ahead from swap to avoid overhead
+  };
+
   system.stateVersion = "25.05";
 }
