@@ -9,11 +9,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796500256,
-        "narHash": "sha256-4FDgrq875Qt+qZ6q/yA2CwT2cG+02f3G1KtG8KFa/BQ=",
+        "lastModified": 1797587785,
+        "narHash": "sha256-pIuY0mt5iQVkOG6GIzJVhpfVMWtgSJJJoiNfvdYXeRQ=",
         "owner": "zhaofengli",
         "repo": "colmena",
-        "rev": "75afae47e7effb1724f27cb4b71553be162536de",
+        "rev": "726d62dec974a561c313d5410fb16daea23b77ad",
         "type": "github"
       },
       "original": {
@@ -103,11 +103,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797414674,
-        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
+        "lastModified": 1797631142,
+        "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+        "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
         "type": "github"
       },
       "original": {
@@ -201,11 +201,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1795560235,
-        "narHash": "sha256-mlTg2Ks99l7DOYqTDeh1iW9L/gp9xAVtAz8bDj+2GTQ=",
+        "lastModified": 1797634507,
+        "narHash": "sha256-bg2VHdkRSxpISclxrTe7dfwGadcUfQkD+z8ID1tHA8Y=",
         "ref": "main",
-        "rev": "1c3da5c9ae3b90c8ba6447c3f52f06393d574692",
-        "revCount": 34,
+        "rev": "5eb58853ca05b3103b3cf2e0ad1296e2f2a566ad",
+        "revCount": 35,
         "type": "git",
         "url": "ssh://git@github.com/theverygaming/nixos-secrets.git"
       },
