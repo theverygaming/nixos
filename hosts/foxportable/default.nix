@@ -99,4 +99,9 @@
   };
 
   system.stateVersion = "25.05";
+
+  # avahi??? On the laptop that's on the PUBLIC internet at 40C3?? Surely not
+  services.avahi.enable = false;
+  # and no SSH either, thanks
+  services.openssh.enable = false;
 }
