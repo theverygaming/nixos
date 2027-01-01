@@ -20,6 +20,7 @@ let
 
     format = "other";
     dontBuild = true;
+    dontCheckPythonMetadata = true;
 
     dependencies = with pkgs.python3Packages; [
       numpy
