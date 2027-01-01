@@ -13,7 +13,7 @@ in
     enable = lib.mkEnableOption "Enable automatic upgrades for flakes";
     dates = lib.mkOption {
       type = lib.types.str;
-      default = "02:00";
+      default = "16:00";
       description = ''
         see system.autoUpgrade.dates
       '';
@@ -55,8 +55,8 @@ in
       randomizedDelaySec = (lib.mkOverride 999) cfg.randomizedDelaySec;
       allowReboot = true;
       rebootWindow = {
-        lower = "02:00";
-        upper = "04:00";
+        lower = "16:00";
+        upper = "18:00";
       };
     };
   };
